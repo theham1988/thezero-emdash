@@ -48,7 +48,7 @@ export interface ProjectData {
 
 const INVEST_PARAGRAPHS = [
 	"Our investment model combines off-plan pricing advantages with a proven, professionally managed rental programme. An experienced hospitality team handles all operations — from marketing and guest check-in to housekeeping and maintenance.",
-	"Your property joins a fair 70/30 rental pool. Income — projected at circa 11% ROI annually — is distributed every six months. Our owner app gives real-time access to occupancy, performance, and personal-use booking.",
+	"Your property joins a fair 70/30 rental pool. Income is distributed every six months. Our owner app gives real-time access to occupancy, performance, and personal-use booking.",
 ];
 const featuresFor = (growth: string, management: string) => [
 	{ title: "Capital Growth", kicker: growth, text: "Secure off-plan pricing with projected asset appreciation through to completion." },
@@ -79,10 +79,9 @@ export const bangTao: ProjectData = {
 		image: `${U}/2026/05/heroBuilding.webp`,
 		badges: ["Award Winner 2025", "85% Sold"],
 		title: "New Condo for Sale in Bang Tao, Phuket",
-		lead: "Phuket's first single-use plastic-free condominium. 85 exclusive units with rooftop pool, sky bar, and in-house managed rental programme — projecting ~11% annual returns. EIA approved. From 6M THB.",
+		lead: "Phuket's first single-use plastic-free condominium. 85 exclusive units with rooftop pool, sky bar, and in-house managed rental programme. EIA approved. From 6M THB.",
 	},
 	heroStats: [
-		{ value: "10%/yr", label: "Guarantee ROI on selected units." },
 		{ value: "6M THB", label: "From" },
 		{ value: "Up to 25%", label: "Capital Growth" },
 		{ value: "Q1 2027", label: "Completion" },
@@ -92,12 +91,11 @@ export const bangTao: ProjectData = {
 	invest: {
 		title: "Investment Model",
 		heading: "Off-Plan Pricing, Proven Returns",
-		lead: "Secure below-market entry with off-plan pricing. Professionally managed rental programme with projected ~11% annual returns.",
+		lead: "Secure below-market entry with off-plan pricing and professionally managed rental programme.",
 		stats: [
 			{ value: "25%", label: "Capital growth upon completion" },
 			{ value: "70/30", label: "Rental pool distribution" },
 			{ value: "85", label: "Exclusive units" },
-			{ value: "10%", label: "Guarantee ROI on selected units." },
 		],
 		timeline: [
 			{ when: "Q1 2025", what: "Construction Start" },
@@ -207,7 +205,6 @@ export const bangTao: ProjectData = {
 		heading: "Common Questions",
 		items: [
 			{ q: "Can foreigners buy freehold condos in Thailand?", a: "Yes. Up to 49% of a condominium's total area can be foreign-owned freehold. Funds must be transferred from abroad in foreign currency. Our legal team provides full guidance and support." },
-			{ q: "What is the projected rental return?", a: "The professionally managed 70/30 rental pool targets approximately 11% annual ROI. Income is distributed every six months, with all operations — marketing, guest check-in, housekeeping, and maintenance — handled for you." },
 			{ q: "Is The Zero Bang Tao EIA approved?", a: "Yes. The development holds an official Environmental Impact Assessment license, confirming full compliance with Thailand's environmental regulations." },
 			{ q: "What are the payment terms?", a: "THB 100,000 reservation fee, then 35% upon contract signature, followed by staged payments of 25%, 10%, 10%, 10% and a final 10% at handover." },
 			{ q: "When is completion?", a: "Completion and handover is targeted for Q1 2027. Construction is well underway on roof, doors & windows phase." },
@@ -227,10 +224,9 @@ export const silhouette: ProjectData = {
 		image: `${U}/2026/11/Silhouette-by-The-Zero-Phuket-rooftop-pool.webp`,
 		badges: ["By Award-Winning Developer", "Construction Started"],
 		title: "New Condo for Sale in Nai Yang Beach",
-		lead: "350m from Nai Yang Beach, steps from Sirinat National Park, 7 minutes from the airport. EIA-approved condominiums with hotel-style amenities, 70/30 rental pool, and projected ~11% annual returns. From 5.12M THB.",
+		lead: "350m from Nai Yang Beach, steps from Sirinat National Park, 7 minutes from the airport. EIA-approved condominiums with hotel-style amenities and 70/30 rental pool. From 5.12M THB.",
 	},
 	heroStats: [
-		{ value: "10%/yr", label: "Guarantee ROI on selected units." },
 		{ value: "5.12M THB", label: "From" },
 		{ value: "Up to 30%", label: "Capital Growth" },
 		{ value: "Q2 2028", label: "Completion" },
@@ -257,7 +253,7 @@ export const silhouette: ProjectData = {
 	invest: {
 		title: "Investment Model",
 		heading: "Off-Plan Pricing, Proven Returns",
-		lead: "Secure below-market entry with off-plan pricing. Professionally managed rental programme with projected ~11% annual returns.",
+		lead: "Secure below-market entry with off-plan pricing and professionally managed rental programme.",
 		stats: [
 			{ value: "30%", label: "Capital growth upon completion" },
 			{ value: "70/30", label: "Rental pool distribution" },
@@ -394,7 +390,6 @@ export const silhouette: ProjectData = {
 		heading: "Common Questions",
 		items: [
 			{ q: "Can foreigners buy freehold condominiums in Thailand?", a: "Yes. Up to 49% of a condominium's total area can be foreign-owned freehold. Funds must be transferred from abroad in foreign currency. Our legal team provides full guidance and support." },
-			{ q: "What is the projected rental return?", a: "The professionally managed 70/30 rental pool targets approximately 11% annual ROI. Income is distributed every six months, with all operations — marketing, guest check-in, housekeeping, and maintenance — handled for you." },
 			{ q: "Is Silhouette EIA approved?", a: "Yes. The development holds an official Environmental Impact Assessment license, confirming full compliance with Thailand's environmental regulations." },
 			{ q: "When does construction begin and complete?", a: "Ground breaks in June 2026 with targeted completion in Q2 2028. Sales are open now, giving early buyers access to the lowest off-plan pricing and maximum capital appreciation." },
 			{ q: "What are the payment terms?", a: "THB 100,000 reservation fee, with mutually agreed staged payments over the construction period. Flexible payment plans are available to suit your needs." },
