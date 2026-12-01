@@ -233,23 +233,6 @@ export const silhouette: ProjectData = {
 	],
 	heroNote: { title: "EIA Approved", text: "Environmental Impact Assessment Licensed" },
 	cta: "Get Free Brochure & Pricing",
-	launch: {
-		eyebrow: "Pre-launch Access Open Now",
-		title: "Earth Residences",
-		lead: "Secure Launch Pricing Before The Next Release Phase",
-		text: "A limited collection of residences within Silhouette by The Zero Phuket.",
-		price: "Starting from THB 110,000 per sqm",
-		points: [
-			"10% Income Protection for 3 Years*",
-			"Up to 30% Capital Growth Potential*",
-			"Only 150 Residences Available",
-			"300m from Nai Yang Beach",
-			"Expected Completion Q2 2028",
-			"Fully Managed Investment",
-		],
-		note: "Receive the current price list, floor plans, availability, and investor pack.",
-		link: { label: "Know More", href: "/silhouette-nai-yang/earth-residences" },
-	},
 	invest: {
 		title: "Investment Model",
 		heading: "Off-Plan Pricing, Proven Returns",
