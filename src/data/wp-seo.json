@@ -144,7 +144,7 @@
      {
       "@type": "Product",
       "name": "The Zero Bang Tao",
-      "description": "Phuket's first single-use plastic-free condominium. 85 exclusive units with rooftop pool, sky bar, and hotel-managed rental programme — projecting ~11% annual returns. EIA approved. From 6M THB.",
+      "description": "Phuket's first single-use plastic-free condominium. 85 exclusive units with rooftop pool, sky bar, and hotel-managed rental programme. EIA approved. From 6M THB.",
       "sku": "200",
       "brand": {
        "@type": "Brand",
@@ -182,7 +182,7 @@
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "The Zero Bang Tao",
-    "description": "Phuket's first single-use plastic-free condominium. 85 exclusive units with rooftop pool, sky bar, and hotel-managed rental programme — projecting ~11% annual returns. EIA approved. From $130,000.",
+    "description": "Phuket's first single-use plastic-free condominium. 85 exclusive units with rooftop pool, sky bar, and hotel-managed rental programme. EIA approved. From $130,000.",
     "url": "https://thezerophuket.com/bang-tao/",
     "aggregateRating": {
      "@type": "AggregateRating",
@@ -332,7 +332,7 @@
      {
       "@type": "Product",
       "name": "The Zero Nai Yang | Condo in Nai Yang Beach",
-      "description": "300m from Nai Yang Beach, steps from Sirinat National Park, 7 minutes from the airport. EIA-approved condominiums with hotel-style amenities, 70/30 rental pool, and projected ~11% annual returns. From 5.12M THB.",
+      "description": "300m from Nai Yang Beach, steps from Sirinat National Park, 7 minutes from the airport. EIA-approved condominiums with hotel-style amenities, 70/30 rental pool, and projected ~11% annual returns. From 4.67M THB.",
       "sku": "200",
       "brand": {
        "@type": "Brand",
@@ -1474,7 +1474,7 @@
      {
       "@type": "Product",
       "name": "The Zero Bang Tao",
-      "description": "Phuket's first single-use plastic-free condominium. 85 exclusive units with rooftop pool, sky bar, and hotel-managed rental programme — projecting ~11% annual returns. EIA approved. From 4.6M THB.",
+      "description": "Phuket's first single-use plastic-free condominium. 85 exclusive units with rooftop pool, sky bar, and hotel-managed rental programme. EIA approved. From 4.6M THB.",
       "sku": "200",
       "brand": {
        "@type": "Brand",

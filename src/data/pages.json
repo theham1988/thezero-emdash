@@ -1189,7 +1189,7 @@
  "silhouette-nai-yang/earth-residences": {
   "slug": "silhouette-nai-yang/earth-residences",
   "title": "Earth Residences",
-  "description": "Earth Residences is being released at introductory launch pricing. As construction progresses and inventory is absorbed, future releases may be offered at",
+  "description": "Season Opening offer at The Zero Nai Yang: 10% off the list price on 10 selected residences and 25% at contract, until 31 January 2027.",
   "hero": null,
   "sections": [
    {
@@ -1197,195 +1197,137 @@
     "items": [
      {
       "t": "h4",
-      "x": "Limited Launch Release"
+      "x": "Season Opening offer · until 31 January 2027"
      }
     ]
    },
    {
-    "heading": "Why Buy Now?",
+    "heading": "10 residences. One final price.",
     "items": [
      {
       "t": "p",
-      "x": "Earth Residences is being released at introductory launch pricing. As construction progresses and inventory is absorbed, future releases may be offered at higher pricing levels."
-     },
-     {
-      "t": "p",
-      "x": "By registering today, you gain access to:"
+      "x": "Ten selected residences at The Zero Nai Yang are offered at 10% off the list price, with 25% at contract instead of 35%. The offer ends on 31 January 2027, or sooner if the residences are reserved."
      },
      {
       "t": "chips",
       "items": [
-       "Current Launch Pricing",
-       "Early Access Inventory",
-       "Preferred Unit Selection",
-       "Investment Analysis",
-       "Payment Plan Details",
-       "Income Protection Information"
-      ]
-     },
-     {
-      "t": "p",
-      "x": "This opportunity is designed for buyers looking to enter the Phuket market before future price adjustments."
-     }
-    ]
-   },
-   {
-    "heading": "Investment Highlights",
-    "items": [
-     {
-      "t": "h4",
-      "x": "10% Income Protection"
-     },
-     {
-      "t": "h3",
-      "x": "Predictable Ownership"
-     },
-     {
-      "t": "p",
-      "x": "Designed to provide additional confidence and predictability during ownership."
-     },
-     {
-      "t": "h4",
-      "x": "Up To 25% Capital Growth"
-     },
-     {
-      "t": "h3",
-      "x": "Early-Stage Upside"
-     },
-     {
-      "t": "p",
-      "x": "Benefit from entering during the early stages of the development cycle."
-     },
-     {
-      "t": "h4",
-      "x": "80/20 Payment Structure"
-     },
-     {
-      "t": "h3",
-      "x": "Lower Upfront Capital"
-     },
-     {
-      "t": "p",
-      "x": "Reduce upfront capital requirements while construction progresses."
-     },
-     {
-      "t": "h4",
-      "x": "Rental Demand Driven"
-     },
-     {
-      "t": "h3",
-      "x": "Prime Location"
-     },
-     {
-      "t": "p",
-      "x": "Nai Yang continues to attract international visitors, long-stay residents, and investors seeking quality accommodation close to the airport and beach."
-     },
-     {
-      "t": "h4",
-      "x": "Phuket's Next Growth Destination"
-     }
-    ]
-   },
-   {
-    "heading": "Why Nai Yang?",
-    "items": [
-     {
-      "t": "p",
-      "x": "Unlike mature areas where pricing has already accelerated significantly, Nai Yang continues to offer strong upside potential while benefiting from excellent infrastructure and increasing international demand."
-     },
-     {
-      "t": "chips",
-      "items": [
-       "300m From Nai Yang Beach",
-       "5 Minutes From Phuket Int'l Airport",
-       "Adjacent To Sirinat National Park",
-       "Growing International Buyer Demand",
-       "Strong Long-Term Appreciation Potential",
-       "Lifestyle Meets Investment"
+       "10% off the list price",
+       "25% at contract instead of 35%",
+       "65% in stages during construction",
+       "10% at handover",
+       "Reserve with THB 100,000",
+       "15 days of due diligence"
       ]
      }
     ]
    },
    {
-    "heading": "Developed For Modern Investors",
+    "heading": "Choose one bonus",
+    "items": [
+     {
+      "t": "h4",
+      "x": "A further 5% off"
+     },
+     {
+      "t": "h3",
+      "x": "Lower price"
+     },
+     {
+      "t": "p",
+      "x": "Taken off the Season Opening price."
+     },
+     {
+      "t": "h4",
+      "x": "A new Jaecoo 5 EV"
+     },
+     {
+      "t": "h3",
+      "x": "Electric car"
+     },
+     {
+      "t": "p",
+      "x": "On residences with an offer price above THB 6M."
+     },
+     {
+      "t": "h4",
+      "x": "Top furniture package"
+     },
+     {
+      "t": "h3",
+      "x": "Ready to move in"
+     },
+     {
+      "t": "p",
+      "x": "Your residence handed over fully furnished."
+     }
+    ]
+   },
+   {
+    "heading": "List prices",
     "items": [
      {
       "t": "p",
-      "x": "Earth Residences combines investment fundamentals with a lifestyle product that attracts both residents and holiday renters."
+      "x": "List prices as of 23 November 2026, subject to availability. Season Opening prices from THB 4.67M."
      },
      {
       "t": "chips",
       "items": [
-       "150 Boutique Residences",
-       "Rooftop Infinity Pool",
-       "Padel Courts",
+       "Studio from THB 4.71M",
+       "1-Bedroom from THB 5.52M",
+       "1-Bedroom Plus from THB 6.54M",
+       "2-Bedroom from THB 7.81M",
+       "Penthouse Suite from THB 13.15M"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "See it before you decide",
+    "items": [
+     {
+      "t": "p",
+      "x": "Two finished show units are open on site in Nai Yang, 7 days a week, by appointment. Not in Phuket? Ask for a live video walkthrough."
+     },
+     {
+      "t": "chips",
+      "items": [
+       "350m from Nai Yang Beach",
+       "Under 10 minutes from the airport",
+       "Beside Sirinat National Park",
+       "150 residences in two low-rise buildings",
+       "Completion Q2 2028",
+       "Freehold or leasehold"
+      ]
+     }
+    ]
+   },
+   {
+    "heading": "What comes with it",
+    "items": [
+     {
+      "t": "chips",
+      "items": [
+       "Rooftop Pool",
+       "Gym",
+       "Spa, Sauna and Steam Room",
        "Golf Simulator",
-       "Wellness Centre",
-       "Fitness Studio",
-       "Cinema Room",
+       "Outdoor Cinema",
        "Co-Working Space",
-       "Professional Rental Management",
-       "Contemporary Tropical Architecture",
+       "Kids' Club",
+       "EV Charging",
+       "Optional 70/30 Rental Programme",
+       "EIA Approved, Building Permit Granted",
        "Developed by The Zero Phuket"
       ]
      }
     ]
    },
    {
-    "heading": "Trust & Credibility",
+    "heading": "Offer terms",
     "items": [
      {
-      "t": "chips",
-      "items": [
-       "EIA Approved Development",
-       "Award-Winning Developer",
-       "Designed For Lifestyle Buyers & Investors",
-       "Strong Rental & Resale Potential",
-       "Transparent Ownership Structure",
-       "Professionally Managed Development",
-       "The Right Fit"
-      ]
-     }
-    ]
-   },
-   {
-    "heading": "Who Is This For?",
-    "items": [
-     {
-      "t": "h3",
-      "x": "Property Investors"
-     },
-     {
       "t": "p",
-      "x": "Seeking capital appreciation and rental demand."
-     },
-     {
-      "t": "h3",
-      "x": "International Buyers"
-     },
-     {
-      "t": "p",
-      "x": "Looking to diversify their property portfolio in Phuket."
-     },
-     {
-      "t": "h3",
-      "x": "Lifestyle Investors"
-     },
-     {
-      "t": "p",
-      "x": "Purchasing a holiday home that also generates income."
-     },
-     {
-      "t": "h3",
-      "x": "Early-Stage Buyers"
-     },
-     {
-      "t": "p",
-      "x": "Entering before future release phases and potential price increases."
-     },
-     {
-      "t": "h4",
-      "x": "Off-Plan — Early Access Pricing"
+      "x": "The Season Opening offer cannot be combined with the discount for paying in full upfront. Residences outside the offer are sold at list price. Prices in Thai baht. Rental income is not guaranteed and depends on occupancy, rates and costs."
      }
     ]
    }
@@ -2026,7 +1968,6 @@
        "ราคาเริ่มต้น: 4.6 ล้านบาท (จองสิทธิ์) · กรรมสิทธิ์ Freehold และ Leasehold",
        "จำนวนยูนิต: 85 ยูนิตเอ็กซ์คลูซีฟ · ห้อง 1–3 ห้องนอน ขนาด 36–95 ตร.ม.",
        "ผลตอบแทนคาดการณ์: ~10–11% ต่อปี ผ่าน Rental Pool 70/30 จ่ายทุก 6 เดือน",
-       "การเติบโตของมูลค่า (Capital Growth): สูงสุด 25% ถึงวันแล้วเสร็จ",
        "กำหนดแล้วเสร็จ: ปลายปี 2569 – ต้นปี 2570 (อยู่ระหว่างก่อสร้าง)",
        "สิ่งอำนวยความสะดวก: สระว่ายน้ำ Infinity 25 ม. บนรูฟท็อป, สกายบาร์, ร้านอาหาร, ฟิตเนส, ซาวน่า, Co-working, รถรับส่งพลังงานแสงอาทิตย์, EV Charging, ที่จอดรถใต้ดิน",
        "ทำเล: หาดบางเทา 1.8 กม. · Boat Avenue 1.3 กม. · Porto de Phuket 1.4 กม. · หาดสุรินทร์ 3.2 กม. · สนามบินภูเก็ต 17 กม."
@@ -2080,7 +2021,6 @@
        "ราคาเริ่มต้น: 4.4 ล้านบาท (สตูดิโอ) · กรรมสิทธิ์ Freehold และ Leasehold",
        "จำนวนยูนิต: 150 ยูนิต ใน 2 อาคารเชื่อมต่อกัน — Zero Earth (83 ยูนิต) และ Zero Sky (67 ยูนิต) · ห้องสตูดิโอถึงเพนต์เฮาส์ 2 ห้องนอน ขนาด 29.5–140 ตร.ม.",
        "ผลตอบแทนคาดการณ์: ~11% ต่อปี ผ่าน Rental Pool 70/30 จ่ายทุก 6 เดือน",
-       "การเติบโตของมูลค่า (Capital Growth): สูงสุด 25%",
        "กำหนดการ: เริ่มก่อสร้าง มิ.ย. 2569 · แล้วเสร็จและโอน ไตรมาส 3 ปี 2571",
        "สิ่งอำนวยความสะดวกเด่น: Zero Padel (1 ใน 10 สนามพาเดลมาตรฐานของภูเก็ต), Zero Golf (กอล์ฟซิมูเลเตอร์), สระ Infinity บนรูฟท็อป, สปา (ซาวน่า/สตีม/ไอซ์บาธ), คิดส์คลับ, โรงหนังกลางแจ้ง, พิคเคิลบอล, รถไฟฟ้ารับส่ง, Pet-Friendly",
        "ทำเล: หาดในยาง 350 ม. · อุทยานสิรินาถ 600 ม. · สนามบิน 2.5 กม. (7 นาที) · หาดไม้ขาว 6 กม."
