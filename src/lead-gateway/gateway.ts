@@ -96,7 +96,7 @@ const dedupeKey = (body: Body) => {
 	return id ? `dd:${id}` : null;
 };
 const fingerprint = (body: Body) =>
-	JSON.stringify([body.form_id, body.name, body.investGoal || body.goal, body.project, body.is_agent]);
+	JSON.stringify([body.form_id, body.name, body.investGoal || body.goal, body.project || body.pref, body.is_agent]);
 
 async function writeLog(env: GatewayEnv, ref: string, status: string, body: Body, extra?: unknown) {
 	console.log("LEAD", JSON.stringify({ ref, status, form_id: body.form_id, email: body.email, campaign: body.utm_campaign, extra: extra ?? null }));
@@ -150,10 +150,12 @@ export function channelOf(body: Body): { channel: string; source: string } {
 /** The Kommo payload - the same shape /invest-sati sends to the Kwid webhook. */
 function kommoPayload(body: Body, ref: string, recaptcha: { token: string; score: number | null }) {
 	const form = FORMS[body.form_id];
-	const projectKey: ProjectKey = form.project ?? PROJECT_ANSWERS[body.project] ?? "both";
+	const projectKey: ProjectKey =
+		form.project ?? PROJECT_ANSWERS[body.project] ?? (Object.hasOwn(PROJECTS, body.pref || "") ? (body.pref as ProjectKey) : "both");
 	const project = PROJECTS[projectKey];
 	const langCode = body.lang_code || body.lang || "en";
 	const language = LANGUAGES[langCode] || "English";
+	if (form.landing) return landingPayload(body, ref, recaptcha, { projectKey, langCode, language });
 	const { channel, source } = channelOf(body);
 	// Without a campaign UTM, the campaign field and tag carry the channel ("SEO", "Direct"...).
 	const campaign = body.utm_campaign || (channel === "Paid Search" || channel === "Campaign" ? "" : channel);
@@ -204,6 +206,64 @@ function kommoPayload(body: Body, ref: string, recaptcha: { token: string; score
 			ip: body._ip || "",
 			submitted_at: new Date().toISOString(),
 			language: langCode,
+		},
+	};
+}
+
+/**
+ * The ad landing page's lead, field for field as the page sent it to the Kwid
+ * webhook before it went through the gateway. Only lead_ref, referrer and
+ * recaptcha_score are new, at the end of the metadata.
+ */
+function landingPayload(
+	body: Body,
+	ref: string,
+	recaptcha: { token: string; score: number | null },
+	p: { projectKey: ProjectKey; langCode: string; language: string },
+) {
+	const form = FORMS[body.form_id];
+	const project = PROJECTS[p.projectKey];
+	const campaign = body.utm_campaign || "";
+	const f = KOMMO.fields;
+	return {
+		name: body.name.trim(),
+		email: body.email.trim(),
+		phone: fullPhone(body),
+		pipeline_id: KOMMO.pipelineId,
+		tags: [...form.tags, project.tag, p.language, campaign || "direct"].join(","),
+		recaptcha_token: recaptcha.token,
+		custom_fields: {
+			[f.property]: project.property,
+			[f.unitType]: "",
+			[f.goal]: body.investGoal || body.goal || "",
+			[f.variant]: body.form_id,
+			[f.utmCampaign]: campaign,
+			[f.utmSource]: body.utm_source || "",
+			is_agent: body.is_agent || "No",
+			language: p.language,
+		},
+		metadata: {
+			form_id: body.form_id,
+			form_name: form.formName,
+			project_preference: p.projectKey,
+			page_url: body.page_url || "",
+			gclid: body.gclid || "",
+			gbraid: body.gbraid || "",
+			wbraid: body.wbraid || "",
+			gad_source: body.gad_source || "",
+			utm_source: body.utm_source || "",
+			utm_medium: body.utm_medium || "",
+			utm_campaign: campaign,
+			utm_content: body.utm_content || "",
+			utm_term: body.utm_term || "",
+			search_term: body.search_term || body.utm_term || "",
+			landing_page: body.landing_page || "",
+			ip: body._ip || body.ip || "",
+			submitted_at: new Date().toISOString(),
+			language: p.langCode,
+			lead_ref: ref,
+			referrer: body.referrer || "",
+			recaptcha_score: recaptcha.score == null ? "" : String(recaptcha.score),
 		},
 	};
 }

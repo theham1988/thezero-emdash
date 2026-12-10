@@ -5,7 +5,7 @@
  * Modelled on the SATI Lead Gateway used for Sudara, with Kommo (through the
  * Kwid webhook) in place of Pipedrive. Kept inside this site's Worker so the
  * forms post to their own domain: no CORS, and the webhook address never
- * appears in a page.
+ * appears in a page. The /invest-sati ad landing page posts here too.
  */
 
 /** reCAPTCHA Enterprise site key used by every Zero form, and the action the forms send. */
@@ -52,6 +52,12 @@ export interface FormConfig {
 	project?: ProjectKey;
 	/** Name of the hidden spam-trap field on the form. */
 	honeypot: string;
+	/**
+	 * Ad landing page form. Its Kommo lead keeps the exact tags, fields and form name
+	 * the page used to send by itself (the dashboard and the conversion upload read
+	 * them), so no channel tag is added and the campaign is the raw utm_campaign.
+	 */
+	landing?: boolean;
 }
 
 export type ProjectKey = "bangtao" | "naiyang" | "both";
@@ -70,6 +76,13 @@ export const PROJECT_ANSWERS: Record<string, ProjectKey> = {
 };
 
 export const FORMS: Record<string, FormConfig> = {
+	// /invest-sati ad landing page (form_id is also the "Form Variant" field in Kommo).
+	zero_a: {
+		formName: "The Zero Phuket - Combined Variant A (Investment)",
+		tags: ["SATI", "Google Ads", "Combined", "Variant A"],
+		honeypot: "website",
+		landing: true,
+	},
 	// Home page contact form: organic ("SEO") and other non-landing-page leads.
 	// The gateway adds a channel tag (SEO, Direct, Referral, Social, Paid Search) from how the visitor arrived.
 	website_home: {

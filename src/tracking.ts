@@ -4,11 +4,13 @@
  * render these two snippets, so IDs only ever change here.
  *
  * Mirrors what thezerophuket.com/invest-sati ran on WordPress:
- * two GTM containers + the Google Ads global tag.
+ * the GTM container + the Google Ads global tag.
  */
 import attribution from "../public/js/zp-attribution.js?raw";
 
-export const GTM_IDS = ["GTM-PZ7QT22L", "GTM-KRW84GHM"] as const;
+// GTM-KRW84GHM is the client's thezerophuket.com container (Zero Developments account).
+// GTM-PZ7QT22L was removed in Dec 2026: its published version held no tags.
+export const GTM_IDS = ["GTM-KRW84GHM"] as const;
 export const GOOGLE_ADS_ID = "AW-16593439829";
 
 const gtmLoader = (id: string) =>

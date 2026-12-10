@@ -6,6 +6,10 @@
  * to a lead even when the visitor browsed other pages before submitting.
  *
  * A new ad click (any tracked parameter in the URL) replaces the stored set.
+ *
+ * When a visitor comes back in a later session without the ad parameters, the
+ * Google Ads click id is read from Google's own first-party cookie (_gcl_aw,
+ * kept 90 days), so the lead can still be matched to its ad click.
  */
 (function () {
 	var KEYS = [
@@ -71,8 +75,25 @@
 		/* storage blocked: the current URL still works below */
 	}
 
+	// "GCL.<timestamp>.<gclid>" (older) or "2.1.k<..>$i<timestamp>" style values: take the click id part.
+	function gclidFromCookie() {
+		try {
+			var m = document.cookie.match(/(?:^|;\s*)_gcl_aw=([^;]+)/);
+			if (!m) return "";
+			var v = decodeURIComponent(m[1]);
+			var old = v.match(/^GCL\.\d+\.(.+)$/);
+			if (old) return old[1];
+			var k = v.match(/(?:^\d+\.\d+\.|\$)k([^$]+)/);
+			return k ? k[1] : "";
+		} catch (e) {
+			return "";
+		}
+	}
+
 	window.zpAttr = function (key) {
-		return params.get(key) || stored[key] || "";
+		var v = params.get(key) || stored[key] || "";
+		if (!v && key === "gclid" && !stored.gbraid && !stored.wbraid) v = gclidFromCookie();
+		return v;
 	};
 	window.zpAttrAll = function () {
 		var out = {};
@@ -80,6 +101,10 @@
 		for (var j = 0; j < KEYS.length; j++) {
 			var cur = params.get(KEYS[j]);
 			if (cur) out[KEYS[j]] = cur;
+		}
+		if (!out.gclid) {
+			var g = window.zpAttr("gclid");
+			if (g) out.gclid = g;
 		}
 		return out;
 	};
