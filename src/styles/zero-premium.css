@@ -433,7 +433,7 @@ details p{font-size:1.05rem;padding-bottom:28px;max-width:62ch}
 .ab-photos .ab-figure:first-child{grid-column:1 / -1;aspect-ratio:16/9}
 .ab-photos .ab-figure{aspect-ratio:4/3}
 .ab-photos .ab-caption{grid-column:1 / -1;padding-top:4px}
-.ab-people{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--ink)}
+.ab-people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--ink)}
 .ab-person{padding:32px 28px 8px 0}
 .ab-person + .ab-person{padding-left:28px;border-left:1px solid var(--line)}
 .ab-person img,.ab-portrait img{width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:center 20%;margin-bottom:22px;background:var(--cream)}
