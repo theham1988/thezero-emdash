@@ -10,7 +10,7 @@ export const prerender = false;
 export const GET: APIRoute = ({ request }) => {
 	const cf = (request as Request & { cf?: { country?: string } }).cf;
 	const country = cf?.country || request.headers.get("cf-ipcountry") || "";
-	return new Response(JSON.stringify({ country, build: "dash-dec17" }), {
+	return new Response(JSON.stringify({ country, build: "dash-dec17b" }), {
 		headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
 	});
 };
